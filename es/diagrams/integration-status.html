@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es" data-theme="dark" data-preset="blueprint">
 <head>
+<link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
 <link rel="stylesheet" href="../../assets/language-switch.css">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -6269,14 +6270,14 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <rect width="100%" height="100%" fill="url(#grid)" />
 
         <!-- Boundaries (behind everything) -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="0" data-composition-frame-label="Trading Agent · independent repository" x="46.5" y="48" width="647.6" height="122" rx="12" class="c-region" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="0" data-composition-frame-label="Trading Agent · repositorio independiente" x="46.5" y="48" width="647.6" height="122" rx="12" class="c-region" stroke-width="1"/>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="1" data-composition-frame-label="Investment Hub · independent repository" x="219.8" y="268" width="300" height="542" rx="12" class="c-region" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="1" data-composition-frame-label="Investment Hub · repositorio independiente" x="219.8" y="268" width="300" height="542" rx="12" class="c-region" stroke-width="1"/>
 
         <!-- Connection paths (before components for correct z-order) -->
         <g data-graph-role="automatic-crossover" style="--step:0">
           <path data-graph-role="automatic-crossover-underlay" d="M 300.5 114 L 416.1 114" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="ta_contract" data-edge-to="ta_publisher" data-edge-label="read-model export" data-edge-key="0" data-edge-id="contract-publisher" data-composition-points="300.5,114;416.1,114" data-composition-crossover="halo" data-composition-independent="true" d="M 300.5 114 L 416.1 114" class="a-default" data-animate="edge" style="--step:0" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-edge-from="ta_contract" data-edge-to="ta_publisher" data-edge-label="exportación del modelo de lectura" data-edge-key="0" data-edge-id="contract-publisher" data-composition-points="300.5,114;416.1,114" data-composition-crossover="halo" data-composition-independent="true" d="M 300.5 114 L 416.1 114" class="a-default" data-animate="edge" style="--step:0" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:1">
           <path data-graph-role="automatic-crossover-underlay" d="M 540.1 150 L 540.1 466 Q 540.1 474 532.1 474 L 489.8 474" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
@@ -6284,19 +6285,19 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         </g>
         <g data-graph-role="automatic-crossover" style="--step:2">
           <path data-graph-role="automatic-crossover-underlay" d="M 358.8 370 L 358.8 438" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="hub_contract" data-edge-to="hub_ingest" data-edge-label="local validation contract" data-edge-key="2" data-edge-id="hub-contract-ingest" data-composition-points="358.8,370;358.8,438" data-composition-crossover="halo" data-composition-independent="true" d="M 358.8 370 L 358.8 438" class="a-default" data-animate="edge" style="--step:2" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-edge-from="hub_contract" data-edge-to="hub_ingest" data-edge-label="contrato de validación local" data-edge-key="2" data-edge-id="hub-contract-ingest" data-composition-points="358.8,370;358.8,438" data-composition-crossover="halo" data-composition-independent="true" d="M 358.8 370 L 358.8 438" class="a-default" data-animate="edge" style="--step:2" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:3">
           <path data-graph-role="automatic-crossover-underlay" d="M 369.8 510 L 369.8 578" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="hub_ingest" data-edge-to="hub_store" data-edge-label="validated atomic persistence" data-edge-key="3" data-edge-id="ingest-store" data-composition-points="369.8,510;369.8,578" data-composition-crossover="halo" data-composition-independent="true" d="M 369.8 510 L 369.8 578" class="a-default" data-animate="edge" style="--step:3" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-edge-from="hub_ingest" data-edge-to="hub_store" data-edge-label="persistirencia atómica validada" data-edge-key="3" data-edge-id="ingest-store" data-composition-points="369.8,510;369.8,578" data-composition-crossover="halo" data-composition-independent="true" d="M 369.8 510 L 369.8 578" class="a-default" data-animate="edge" style="--step:3" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:4">
           <path data-graph-role="automatic-crossover-underlay" d="M 369.8 650 L 369.8 718" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="hub_store" data-edge-to="hub_read" data-edge-label="read projection" data-edge-key="4" data-edge-id="store-read" data-composition-points="369.8,650;369.8,718" data-composition-crossover="halo" data-composition-independent="true" d="M 369.8 650 L 369.8 718" class="a-default" data-animate="edge" style="--step:4" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-edge-from="hub_store" data-edge-to="hub_read" data-edge-label="proyección de lectura" data-edge-key="4" data-edge-id="store-read" data-composition-points="369.8,650;369.8,718" data-composition-crossover="halo" data-composition-independent="true" d="M 369.8 650 L 369.8 718" class="a-default" data-animate="edge" style="--step:4" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
 
         <!-- Components -->
-        <g id="node-ta_contract" data-node-id="ta_contract" data-node-label="Trading Agent Read Model" tabindex="0" role="button" aria-label="Focus Trading Agent Read Model, V1 + V2 producer contracts, Trading Agent · independent repository" aria-pressed="false" data-node-kind="backend" data-node-sublabel="V1 + V2 producer contracts" data-node-tag="checked-in" data-node-context="Trading Agent · independent repository">
+        <g id="node-ta_contract" data-node-id="ta_contract" data-node-label="Modelo de lectura de Trading Agent" tabindex="0" role="button" aria-label="Centrar en Modelo de lectura de Trading Agent · Contratos de productor V1 y V2 · Trading Agent · repositorio independiente · confirmado en el repositorio" aria-pressed="false" data-node-kind="backend" data-node-sublabel="contratos de productor V1 y V2" data-node-tag="checked-in" data-node-context="Trading Agent · repositorio independiente">
           <title>Modelo de lectura de Trading Agent · Contratos de productor V1 y V2 · Trading Agent · repositorio independiente · confirmado en el repositorio</title>
           <rect x="76.5" y="78" width="224" height="72" rx="8" class="c-mask"/>
           <rect x="76.5" y="78" width="224" height="72" rx="8" class="c-backend" data-animate="node" style="--step:0" stroke-width="1.5"/>
@@ -6308,7 +6309,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <text data-detail="fine" x="188.5" y="142" class="t-backend" font-size="7" text-anchor="middle">confirmado en el repositorio</text>
         </g>
 
-        <g id="node-ta_publisher" data-node-id="ta_publisher" data-node-label="Optional Snapshot Publisher" tabindex="0" role="button" aria-label="Focus Optional Snapshot Publisher, disabled by default · HTTPS + bearer, Trading Agent · independent repository" aria-pressed="false" data-node-kind="backend" data-node-sublabel="disabled by default · HTTPS + bearer" data-node-tag="checked-in" data-node-context="Trading Agent · independent repository">
+        <g id="node-ta_publisher" data-node-id="ta_publisher" data-node-label="Publicador opcional de snapshots" tabindex="0" role="button" aria-label="Centrar en Publicador opcional de snapshots · desactivado por defecto · HTTPS + bearer · Trading Agent · repositorio independiente · confirmado en el repositorio" aria-pressed="false" data-node-kind="backend" data-node-sublabel="desactivado por defecto · HTTPS + bearer" data-node-tag="checked-in" data-node-context="Trading Agent · repositorio independiente">
           <title>Publicador opcional de snapshots · desactivado por defecto · HTTPS + bearer · Trading Agent · repositorio independiente · confirmado en el repositorio</title>
           <rect x="416.1" y="78" width="248" height="72" rx="8" class="c-mask"/>
           <rect x="416.1" y="78" width="248" height="72" rx="8" class="c-backend" data-animate="node" style="--step:1" stroke-width="1.5"/>
@@ -6320,7 +6321,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <text data-detail="fine" x="540.1" y="142" class="t-backend" font-size="7" text-anchor="middle">confirmado en el repositorio</text>
         </g>
 
-        <g id="node-hub_contract" data-node-id="hub_contract" data-node-label="Hub Schema Copies" tabindex="0" role="button" aria-label="Focus Hub Schema Copies, V1 and V2 differ from producer, Investment Hub · independent repository" aria-pressed="false" data-node-kind="backend" data-node-sublabel="V1 and V2 differ from producer" data-node-tag="working tree" data-node-context="Investment Hub · independent repository">
+        <g id="node-hub_contract" data-node-id="hub_contract" data-node-label="Copias de esquemas de Hub" tabindex="0" role="button" aria-label="Centrar en Copias de esquemas de Hub · V1 y V2 difieren del productor · Investment Hub · repositorio independiente · copia de trabajo" aria-pressed="false" data-node-kind="backend" data-node-sublabel="V1 y V2 difieren del productor" data-node-tag="working tree" data-node-context="Investment Hub · repositorio independiente">
           <title>Copias de esquemas de Hub · V1 y V2 difieren del productor · Investment Hub · repositorio independiente · copia de trabajo</title>
           <rect x="249.8" y="298" width="240" height="72" rx="8" class="c-mask"/>
           <rect x="249.8" y="298" width="240" height="72" rx="8" class="c-backend" data-animate="node" style="--step:2" stroke-width="1.5"/>
@@ -6332,7 +6333,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <text data-detail="fine" x="369.8" y="362" class="t-backend" font-size="7" text-anchor="middle">copia de trabajo</text>
         </g>
 
-        <g id="node-hub_ingest" data-node-id="hub_ingest" data-node-label="Hub Snapshot Ingest" tabindex="0" role="button" aria-label="Focus Hub Snapshot Ingest, authenticated route · uncommitted, Investment Hub · independent repository" aria-pressed="false" data-node-kind="security" data-node-sublabel="authenticated route · uncommitted" data-node-tag="working tree" data-node-context="Investment Hub · independent repository">
+        <g id="node-hub_ingest" data-node-id="hub_ingest" data-node-label="Recepción de snapshots de Hub" tabindex="0" role="button" aria-label="Centrar en Recepción de snapshots de Hub · ruta autenticada · sin confirmar · Investment Hub · repositorio independiente · copia de trabajo" aria-pressed="false" data-node-kind="security" data-node-sublabel="ruta autenticada · sin confirmar" data-node-tag="working tree" data-node-context="Investment Hub · repositorio independiente">
           <title>Recepción de snapshots de Hub · ruta autenticada · sin confirmar · Investment Hub · repositorio independiente · copia de trabajo</title>
           <rect x="249.8" y="438" width="240" height="72" rx="8" class="c-mask"/>
           <rect x="249.8" y="438" width="240" height="72" rx="8" class="c-security" data-animate="node" style="--step:2" stroke-width="1.5"/>
@@ -6345,7 +6346,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <text data-detail="fine" x="369.8" y="502" class="t-security" font-size="7" text-anchor="middle">copia de trabajo</text>
         </g>
 
-        <g id="node-hub_store" data-node-id="hub_store" data-node-label="Hub Snapshot Repository" tabindex="0" role="button" aria-label="Focus Hub Snapshot Repository, database function + history/latest, Investment Hub · independent repository" aria-pressed="false" data-node-kind="database" data-node-sublabel="database function + history/latest" data-node-tag="working tree" data-node-context="Investment Hub · independent repository">
+        <g id="node-hub_store" data-node-id="hub_store" data-node-label="Repositorio de snapshots de Hub" tabindex="0" role="button" aria-label="Centrar en Repositorio de snapshots de Hub · función de base de datos + historial/último · Investment Hub · repositorio independiente · copia de trabajo" aria-pressed="false" data-node-kind="database" data-node-sublabel="función de base de datos + historial/último" data-node-tag="working tree" data-node-context="Investment Hub · repositorio independiente">
           <title>Repositorio de snapshots de Hub · función de base de datos + historial/último · Investment Hub · repositorio independiente · copia de trabajo</title>
           <rect x="249.8" y="578" width="240" height="72" rx="8" class="c-mask"/>
           <rect x="249.8" y="578" width="240" height="72" rx="8" class="c-database" data-animate="node" style="--step:4" stroke-width="1.5"/>
@@ -6358,7 +6359,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <text data-detail="fine" x="369.8" y="642" class="t-database" font-size="7" text-anchor="middle">copia de trabajo</text>
         </g>
 
-        <g id="node-hub_read" data-node-id="hub_read" data-node-label="Broker Lab Read Model" tabindex="0" role="button" aria-label="Focus Broker Lab Read Model, UI projection · uncommitted, Investment Hub · independent repository" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="UI projection · uncommitted" data-node-tag="working tree" data-node-context="Investment Hub · independent repository">
+        <g id="node-hub_read" data-node-id="hub_read" data-node-label="Modelo de lectura de Broker Lab" tabindex="0" role="button" aria-label="Centrar en Modelo de lectura de Broker Lab · proyección de interfaz · sin confirmar · Investment Hub · repositorio independiente · copia de trabajo" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="proyección de interfaz · sin confirmar" data-node-tag="working tree" data-node-context="Investment Hub · repositorio independiente">
           <title>Modelo de lectura de Broker Lab · proyección de interfaz · sin confirmar · Investment Hub · repositorio independiente · copia de trabajo</title>
           <rect x="249.8" y="718" width="240" height="72" rx="8" class="c-mask"/>
           <rect x="249.8" y="718" width="240" height="72" rx="8" class="c-frontend" data-animate="node" style="--step:5" stroke-width="1.5"/>
@@ -6374,7 +6375,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         </g>
 
         <!-- Connection labels -->
-        <g data-detail="context" data-edge-from="ta_contract" data-edge-to="ta_publisher" data-edge-label="read-model export" data-edge-key="0" data-edge-id="contract-publisher">
+        <g data-detail="context" data-edge-from="ta_contract" data-edge-to="ta_publisher" data-edge-label="exportación del modelo de lectura" data-edge-key="0" data-edge-id="contract-publisher">
           <rect x="312.5" y="94" width="91.6" height="14" rx="3" class="c-mask"/>
           <text x="358.3" y="104" class="t-edge-default" font-size="10" font-weight="500" textLength="87.6" lengthAdjust="spacingAndGlyphs" text-anchor="middle">exportación del modelo de lectura</text>
         </g>
@@ -6382,26 +6383,26 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <rect x="293.1283018867926" y="248.3333333333331" width="245.2" height="14" rx="3" class="c-mask"/>
           <text x="415.72830188679256" y="258.3333333333331" class="t-edge-dashed" font-size="10" font-weight="500" textLength="241.2" lengthAdjust="spacingAndGlyphs" text-anchor="middle">puente HTTP preparado · no verificado en operación</text>
         </g>
-        <g data-detail="context" data-edge-from="hub_contract" data-edge-to="hub_ingest" data-edge-label="local validation contract" data-edge-key="2" data-edge-id="hub-contract-ingest">
+        <g data-detail="context" data-edge-from="hub_contract" data-edge-to="hub_ingest" data-edge-label="contrato de validación local" data-edge-key="2" data-edge-id="hub-contract-ingest">
           <rect x="222.8" y="397" width="130" height="14" rx="3" class="c-mask"/>
           <text x="287.8" y="407" class="t-edge-default" font-size="10" font-weight="500" textLength="126" lengthAdjust="spacingAndGlyphs" text-anchor="middle">contrato de validación local</text>
         </g>
-        <g data-detail="context" data-edge-from="hub_ingest" data-edge-to="hub_store" data-edge-label="validated atomic persistence" data-edge-key="3" data-edge-id="ingest-store">
+        <g data-detail="context" data-edge-from="hub_ingest" data-edge-to="hub_store" data-edge-label="persistirencia atómica validada" data-edge-key="3" data-edge-id="ingest-store">
           <rect x="224.23973509933782" y="537" width="144.4" height="14" rx="3" class="c-mask"/>
           <text x="296.43973509933784" y="547" class="t-edge-default" font-size="10" font-weight="500" textLength="140.4" lengthAdjust="spacingAndGlyphs" text-anchor="middle">persistencia atómica validada</text>
         </g>
-        <g data-detail="context" data-edge-from="hub_store" data-edge-to="hub_read" data-edge-label="read projection" data-edge-key="4" data-edge-id="store-read">
+        <g data-detail="context" data-edge-from="hub_store" data-edge-to="hub_read" data-edge-label="proyección de lectura" data-edge-key="4" data-edge-id="store-read">
           <rect x="281.8" y="677" width="82" height="14" rx="3" class="c-mask"/>
           <text x="322.8" y="687" class="t-edge-default" font-size="10" font-weight="500" textLength="78" lengthAdjust="spacingAndGlyphs" text-anchor="middle">proyección de lectura</text>
         </g>
 
         <!-- Boundary labels (foreground masks keep routes out of titles) -->
-        <g data-graph-role="structural-frame-label" data-composition-frame-id="0" data-composition-frame-kind="region" data-composition-frame-label="Trading Agent · independent repository">
+        <g data-graph-role="structural-frame-label" data-composition-frame-id="0" data-composition-frame-kind="region" data-composition-frame-label="Trading Agent · repositorio independiente">
           <rect data-graph-role="structural-frame-label-mask" x="50.5" y="58" width="215.2" height="16" rx="3" class="c-mask"/>
           <text data-boundary-label="" x="54.5" y="71" class="t-cloud" font-size="9" font-weight="600">Trading Agent · repositorio independiente</text>
         </g>
 
-        <g data-graph-role="structural-frame-label" data-composition-frame-id="1" data-composition-frame-kind="region" data-composition-frame-label="Investment Hub · independent repository">
+        <g data-graph-role="structural-frame-label" data-composition-frame-id="1" data-composition-frame-kind="region" data-composition-frame-label="Investment Hub · repositorio independiente">
           <rect data-graph-role="structural-frame-label-mask" x="223.8" y="278" width="220.6" height="16" rx="3" class="c-mask"/>
           <text data-boundary-label="" x="227.8" y="291" class="t-cloud" font-size="9" font-weight="600">Investment Hub · repositorio independiente</text>
         </g>
@@ -6506,7 +6507,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
               <div class="semantic-passport-evidence-links" id="focus-evidence-links"></div>
             </div>
             <div class="semantic-passport-drilldowns" id="focus-drilldowns" hidden>
-              <span class="semantic-passport-drilldowns-label">Diagramaas secundarios</span>
+              <span class="semantic-passport-drilldowns-label">Diagramas secundarios</span>
               <div class="semantic-passport-drilldowns-list" id="focus-drilldowns-list" role="group" aria-label="Abrir un diagrama secundario"></div>
               <small class="semantic-passport-drilldowns-hint">Ctrl+clic o doble clic abre la primera entrada</small>
             </div>
