@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="dark light">
   <meta name="generator" content="archify 3.3.5">
   <meta name="archify-reader-contract" content="declared-wide-v1">
-  <title>Arquitectura del ecosistema Diagram</title>
+  <title>Arquitectura del ecosistema Diagrama</title>
   <script>
     // Resolve the theme before first paint so light-preference users don't
     // see a dark flash. The toolbar script below re-applies with UI state.
@@ -6099,98 +6099,98 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   <!-- Toolbar: theme, live visual style, trace motion, presentation stage, and export.
        Motion appears only for trace-enabled artifacts and has no shortcut;
        Keyboard: T toggles theme, S cycles style, F toggles the stage, E opens export. -->
-  <div class="toolbarra" role="toolbarra" aria-label="Diagram actions">
-    <div class="toolbarra-group">
+  <div class="toolbar" role="toolbar" aria-label="Acciones del diagrama">
+    <div class="toolbar-group">
     <button id="btn-theme" type="button"
-            title="Toggle theme (T)"
-            aria-label="Toggle color theme"
+            title="Cambiar tema (T)"
+            aria-label="Cambiar tema de color"
             aria-pressed="false">
-      <span id="theme-icon" class="toolbarra-icon" aria-hidden="true"></span>
-      <span id="theme-label">Dark</span>
+      <span id="theme-icon" class="toolbar-icon" aria-hidden="true"></span>
+      <span id="theme-label">Oscuro</span>
     </button>
     <div class="preset-wrap">
       <button id="btn-preset" type="button"
-              title="Choose visual style (S cycles)"
-              aria-label="Choose visual style"
+              title="Elegir estilo visual (S alterna)"
+              aria-label="Elegir estilo visual"
               aria-haspopup="menu"
               aria-expanded="false"
               aria-controls="preset-menu"
               aria-keyshortcuts="S">
         <span class="preset-control-mark" aria-hidden="true"></span>
-        <span id="preset-label">Style</span>
-        <span class="toolbarra-icon toolbarra-chevron" aria-hidden="true"></span>
+        <span id="preset-label">Estilo</span>
+        <span class="toolbar-icon toolbar-chevron" aria-hidden="true"></span>
       </button>
-      <div class="preset-menu" id="preset-menu" role="menu" aria-label="Visual style">
-        <div class="preset-menu-heading" role="presentation"><span>Visual identity</span><span class="preset-menu-shortcut"><kbd>S</kbd>to cycle</span></div>
+      <div class="preset-menu" id="preset-menu" role="menu" aria-label="Estilo visual">
+        <div class="preset-menu-heading" role="presentation"><span>Identidad visual</span><span class="preset-menu-shortcut"><kbd>S</kbd>para cambiar</span></div>
         <button class="preset-option" data-preset-value="classic" type="button" role="menuitemradio" aria-checked="false" tabindex="-1">
           <span class="preset-option-swatch classic" aria-hidden="true"></span>
-          <span class="preset-option-copy"><strong>Classic</strong><small>Stable technical default</small></span>
+          <span class="preset-option-copy"><strong>Clásico</strong><small>Estilo técnico estable</small></span>
           <span class="preset-option-check" aria-hidden="true"></span>
         </button>
-        <button class="preset-option" data-preset-value="señal-flow" type="button" role="menuitemradio" aria-checked="false" tabindex="-1">
-          <span class="preset-option-swatch señal-flow" aria-hidden="true"></span>
-          <span class="preset-option-copy"><strong>Signal Flow</strong><small>Motion-forward presentation</small></span>
+        <button class="preset-option" data-preset-value="signal-flow" type="button" role="menuitemradio" aria-checked="false" tabindex="-1">
+          <span class="preset-option-swatch signal-flow" aria-hidden="true"></span>
+          <span class="preset-option-copy"><strong>Flujo de señales</strong><small>Presentaración con énfasis en movimiento</small></span>
           <span class="preset-option-check" aria-hidden="true"></span>
         </button>
         <button class="preset-option" data-preset-value="blueprint" type="button" role="menuitemradio" aria-checked="false" tabindex="-1">
           <span class="preset-option-swatch blueprint" aria-hidden="true"></span>
-          <span class="preset-option-copy"><strong>Blueprint</strong><small>Engineering review</small></span>
+          <span class="preset-option-copy"><strong>Plano técnico</strong><small>Revisión de ingeniería</small></span>
           <span class="preset-option-check" aria-hidden="true"></span>
         </button>
         <button class="preset-option" data-preset-value="editorial" type="button" role="menuitemradio" aria-checked="false" tabindex="-1">
           <span class="preset-option-swatch editorial" aria-hidden="true"></span>
-          <span class="preset-option-copy"><strong>Editorial</strong><small>Publication and launch notes</small></span>
+          <span class="preset-option-copy"><strong>Editorial</strong><small>Notas de publicación y lanzamiento</small></span>
           <span class="preset-option-check" aria-hidden="true"></span>
         </button>
       </div>
     </div>
     <button id="btn-motion" type="button" hidden
-            title="Pause motion"
-            aria-label="Pause motion"
+            title="Pausar animación"
+            aria-label="Pausar animación"
             aria-pressed="true">
       <span class="motion-control-dot" aria-hidden="true"></span>
-      <span id="motion-label">Live</span>
+      <span id="motion-label">En vivo</span>
     </button>
     <button id="btn-present" type="button"
-            title="Presentation stage (F)"
-            aria-label="Enter presentation stage"
+            title="Modo presentación (F)"
+            aria-label="Entrar al modo presentación"
             aria-pressed="false">
-      <span id="present-icon" class="toolbarra-icon" aria-hidden="true"></span>
-      <span id="present-label">Present</span>
+      <span id="present-icon" class="toolbar-icon" aria-hidden="true"></span>
+      <span id="present-label">Presentar</span>
     </button>
     </div>
     <div class="export-wrap">
       <button id="btn-export" type="button"
-              title="Export diagram (E)"
-              aria-label="Export diagram"
+              title="Exportarar diagrama (E)"
+              aria-label="Exportarar diagrama"
               aria-haspopup="menu"
               aria-expanded="false"
               aria-controls="export-menu">
-        Export <span class="toolbarra-icon toolbarra-chevron" aria-hidden="true"></span>
+        Exportar <span class="toolbar-icon toolbar-chevron" aria-hidden="true"></span>
       </button>
-      <div class="export-menu" id="export-menu" role="menu" aria-label="Export">
+      <div class="export-menu" id="export-menu" role="menu" aria-label="Exportarar">
         <div class="export-menu-header" role="presentation">
-          <div><strong>Export diagram</strong><span>Portable, clean outputs</span></div>
+          <div><strong>Exportarar diagrama</strong><span>Exportaraciones portables y limpias</span></div>
           <kbd>E</kbd>
         </div>
-        <div class="export-menu-section" role="group" aria-label="Share">
-          <span class="export-menu-heading" aria-hidden="true">Share</span>
-          <button data-action="route-share-card" type="button" role="menuitem" tabindex="-1" hidden disabled><span class="export-item-copy"><strong>Route Share Card</strong><small class="hint">1200&times;630 PNG</small></span></button>
-          <button data-action="reach-share-card" type="button" role="menuitem" tabindex="-1" hidden disabled><span class="export-item-copy"><strong>Reach Share Card</strong><small class="hint">1200&times;630 PNG</small></span></button>
-          <button data-action="copy" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>Copy diagram</strong><small class="hint">PNG to clipboard</small></span></button>
+        <div class="export-menu-section" role="group" aria-label="Compartir">
+          <span class="export-menu-heading" aria-hidden="true">Compartir</span>
+          <button data-action="route-share-card" type="button" role="menuitem" tabindex="-1" hidden disabled><span class="export-item-copy"><strong>Tarjeta para compartir ruta</strong><small class="hint">PNG de 1200×630</small></span></button>
+          <button data-action="reach-share-card" type="button" role="menuitem" tabindex="-1" hidden disabled><span class="export-item-copy"><strong>Tarjeta para compartir alcance</strong><small class="hint">PNG de 1200×630</small></span></button>
+          <button data-action="copy" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>Copiar diagrama</strong><small class="hint">Copiar PNG al portapapeles</small></span></button>
         </div>
-        <div class="export-menu-section" role="group" aria-label="Raster images">
-          <span class="export-menu-heading" aria-hidden="true">Image</span>
-          <button data-format="png" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>PNG</strong><small class="hint">Lossless image</small></span></button>
-          <button data-format="jpeg" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>JPEG</strong><small class="hint">Compact image</small></span></button>
-          <button data-format="webp" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>WebP</strong><small class="hint">Modern image</small></span></button>
+        <div class="export-menu-section" role="group" aria-label="Imágenes rasterizadas">
+          <span class="export-menu-heading" aria-hidden="true">Imagen</span>
+          <button data-format="png" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>PNG</strong><small class="hint">Imagenn sin pérdida</small></span></button>
+          <button data-format="jpeg" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>JPEG</strong><small class="hint">Imagenn compacta</small></span></button>
+          <button data-format="webp" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>WebP</strong><small class="hint">Imagenn moderna</small></span></button>
         </div>
-        <div class="export-menu-section" role="group" aria-label="Vector and motion">
-          <span class="export-menu-heading" aria-hidden="true">Vector &amp; motion</span>
-          <button data-format="svg" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>SVG · Auto</strong><small class="hint">Matches host theme</small></span></button>
-          <button data-format="svg-light" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>SVG · Light</strong><small class="hint">Always light</small></span></button>
-          <button data-format="svg-dark" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>SVG · Dark</strong><small class="hint">Always dark</small></span></button>
-          <button data-format="webm" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>WebM</strong><small class="hint">6s motion</small></span></button>
+        <div class="export-menu-section" role="group" aria-label="Vector y movimiento">
+          <span class="export-menu-heading" aria-hidden="true">Vector y movimiento</span>
+          <button data-format="svg" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>SVG · automático</strong><small class="hint">Coincide con el tema del sistema</small></span></button>
+          <button data-format="svg-light" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>SVG · claro</strong><small class="hint">Siempre claro</small></span></button>
+          <button data-format="svg-dark" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>SVG · oscuro</strong><small class="hint">Siempre oscuro</small></span></button>
+          <button data-format="webm" type="button" role="menuitem" tabindex="-1"><span class="export-item-copy"><strong>WebM</strong><small class="hint">Animación de 6 s</small></span></button>
         </div>
       </div>
     </div>
@@ -6199,10 +6199,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   <div class="container">
     <!-- Header -->
     <div class="header">
-      <div class="parent-back-barra no-print" id="parent-back-barra" hidden>
-        <button id="btn-parent-back" type="button" aria-label="Return to the parent diagram" title="Return to the parent diagram">
+      <div class="parent-back-bar no-print" id="parent-back-bar" hidden>
+        <button id="btn-parent-back" type="button" aria-label="Volver al diagrama principal" title="Volver al diagrama principal">
           <span class="parent-back-arrow" aria-hidden="true">&#8592;</span>
-          <span>Back to parent</span>
+          <span>Volver al diagrama principal</span>
         </button>
       </div>
       <div class="header-row"
@@ -6269,22 +6269,22 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <rect width="100%" height="100%" fill="url(#grid)" />
 
         <!-- Boundaries (behind everything) -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="0" data-composition-frame-label="Trading Agent · repositorio independiente" x="350.9" y="48" width="600" height="542" rx="12" class="c-region" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="0" data-composition-frame-label="Trading Agent · independent repository" x="350.9" y="48" width="600" height="542" rx="12" class="c-region" stroke-width="1"/>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="1" data-composition-frame-label="Investment Hub · repositorio independiente" x="497.4" y="716" width="308" height="682" rx="12" class="c-region" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="1" data-composition-frame-label="Investment Hub · independent repository" x="497.4" y="716" width="308" height="682" rx="12" class="c-region" stroke-width="1"/>
 
         <!-- Connection paths (before components for correct z-order) -->
         <g data-graph-role="automatic-crossover" style="--step:0">
           <path data-graph-role="automatic-crossover-underlay" d="M 188.5 304 L 188.5 142 Q 188.5 134 196.5 134 L 384.9 134" fill="none" stroke="var(--mask)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="researcher" data-edge-to="ta_cli" data-edge-label="ejecutar flujo local" data-edge-key="0" data-edge-id="research-ta" data-composition-points="188.5,304;188.5,134;384.9,134" data-composition-crossover="halo" data-composition-independent="true" d="M 188.5 304 L 188.5 142 Q 188.5 134 196.5 134 L 384.9 134" class="a-emphasis" data-animate="edge" style="--step:0" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+          <path data-edge-from="researcher" data-edge-to="ta_cli" data-edge-label="run local workflow" data-edge-key="0" data-edge-id="research-ta" data-composition-points="188.5,304;188.5,134;384.9,134" data-composition-crossover="halo" data-composition-independent="true" d="M 188.5 304 L 188.5 142 Q 188.5 134 196.5 134 L 384.9 134" class="a-emphasis" data-animate="edge" style="--step:0" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:1">
           <path data-graph-role="automatic-crossover-underlay" d="M 504.9 150 L 504.9 218" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="ta_cli" data-edge-to="market_data" data-edge-label="entrada explícita de adquisición / reproducción" data-edge-key="1" data-edge-id="ta-data" data-composition-points="504.9,150;504.9,218" data-composition-crossover="halo" data-composition-independent="true" d="M 504.9 150 L 504.9 218" class="a-default" data-animate="edge" style="--step:1" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-edge-from="ta_cli" data-edge-to="market_data" data-edge-label="explicit acquisition / replay input" data-edge-key="1" data-edge-id="ta-data" data-composition-points="504.9,150;504.9,218" data-composition-crossover="halo" data-composition-independent="true" d="M 504.9 150 L 504.9 218" class="a-default" data-animate="edge" style="--step:1" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:2">
           <path data-graph-role="automatic-crossover-underlay" d="M 504.9 290 L 504.9 358" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="market_data" data-edge-to="decision_engine" data-edge-label="M1 usa fixture; la ruta normalizada es independiente" data-edge-key="2" data-edge-id="data-engine" data-composition-points="504.9,290;504.9,358" data-composition-crossover="halo" data-composition-independent="true" d="M 504.9 290 L 504.9 358" class="a-dashed" data-animate="edge" style="--step:2" stroke-width="1.5" marker-end="url(#arrowhead-dashed)"/>
+          <path data-edge-from="market_data" data-edge-to="decision_engine" data-edge-label="M1 uses fixture; normalized path is separate" data-edge-key="2" data-edge-id="data-engine" data-composition-points="504.9,290;504.9,358" data-composition-crossover="halo" data-composition-independent="true" d="M 504.9 290 L 504.9 358" class="a-dashed" data-animate="edge" style="--step:2" stroke-width="1.5" marker-end="url(#arrowhead-dashed)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:3">
           <path data-graph-role="automatic-crossover-underlay" d="M 504.9 430 L 504.9 498" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
@@ -6296,11 +6296,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         </g>
         <g data-graph-role="automatic-crossover" style="--step:5">
           <path data-graph-role="automatic-crossover-underlay" d="M 793.4 570 L 793.4 1034 Q 793.4 1042 785.4 1042 L 775.4 1042" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="ta_publisher" data-edge-to="hub_api" data-edge-label="candidato HTTPS preparado · no se muestra conexión activa" data-edge-key="5" data-edge-id="publisher-hub" data-composition-points="793.4,570;793.4,1042;775.4,1042" data-composition-crossover="halo" data-composition-independent="true" d="M 793.4 570 L 793.4 1034 Q 793.4 1042 785.4 1042 L 775.4 1042" class="a-dashed" data-animate="edge" style="--step:5" stroke-width="1.5" marker-end="url(#arrowhead-dashed)"/>
+          <path data-edge-from="ta_publisher" data-edge-to="hub_api" data-edge-label="prepared HTTPS candidate · no live link shown" data-edge-key="5" data-edge-id="publisher-hub" data-composition-points="793.4,570;793.4,1042;775.4,1042" data-composition-crossover="halo" data-composition-independent="true" d="M 793.4 570 L 793.4 1034 Q 793.4 1042 785.4 1042 L 775.4 1042" class="a-dashed" data-animate="edge" style="--step:5" stroke-width="1.5" marker-end="url(#arrowhead-dashed)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:6">
           <path data-graph-role="automatic-crossover-underlay" d="M 217 520 L 217 754 Q 217 762 225 762 L 527.4 762" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="mcp_client" data-edge-to="hub_auth" data-edge-label="token bearer OAuth" data-edge-key="6" data-edge-id="client-auth" data-composition-points="217,520;217,762;527.4,762" data-composition-crossover="halo" data-composition-independent="true" d="M 217 520 L 217 754 Q 217 762 225 762 L 527.4 762" class="a-security" data-animate="edge" style="--step:6" stroke-width="1.5" marker-end="url(#arrowhead-security)"/>
+          <path data-edge-from="mcp_client" data-edge-to="hub_auth" data-edge-label="OAuth bearer token" data-edge-key="6" data-edge-id="client-auth" data-composition-points="217,520;217,762;527.4,762" data-composition-crossover="halo" data-composition-independent="true" d="M 217 520 L 217 754 Q 217 762 225 762 L 527.4 762" class="a-security" data-animate="edge" style="--step:6" stroke-width="1.5" marker-end="url(#arrowhead-security)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:7">
           <path data-graph-role="automatic-crossover-underlay" d="M 651.4 818 L 651.4 886" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
@@ -6312,7 +6312,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         </g>
         <g data-graph-role="automatic-crossover" style="--step:9">
           <path data-graph-role="automatic-crossover-underlay" d="M 651.4 1098 L 651.4 1166" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="hub_api" data-edge-to="hub_store" data-edge-label="persistirencia validada" data-edge-key="9" data-edge-id="api-db" data-composition-points="651.4,1098;651.4,1166" data-composition-crossover="halo" data-composition-independent="true" d="M 651.4 1098 L 651.4 1166" class="a-default" data-animate="edge" style="--step:9" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-edge-from="hub_api" data-edge-to="hub_store" data-edge-label="persistencia validada" data-edge-key="9" data-edge-id="api-db" data-composition-points="651.4,1098;651.4,1166" data-composition-crossover="halo" data-composition-independent="true" d="M 651.4 1098 L 651.4 1166" class="a-default" data-animate="edge" style="--step:9" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:10">
           <path data-graph-role="automatic-crossover-underlay" d="M 651.4 1238 L 651.4 1306" fill="none" stroke="var(--mask)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
@@ -6320,7 +6320,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         </g>
 
         <!-- Components -->
-        <g id="node-researcher" data-node-id="researcher" data-node-label="Investigador" tabindex="0" role="button" aria-label="Focus Investigador, CLI local + navegador, Architecture component" aria-pressed="false" data-node-kind="external" data-node-sublabel="CLI local + navegador" data-node-context="Architecture component">
+        <g id="node-researcher" data-node-id="researcher" data-node-label="Researcher" tabindex="0" role="button" aria-label="Focus Researcher, local CLI + browser, Architecture component" aria-pressed="false" data-node-kind="external" data-node-sublabel="local CLI + browser" data-node-context="Architecture component">
           <title>Investigador · CLI local + navegador · componente de arquitectura</title>
           <rect x="76.5" y="304" width="128" height="60" rx="8" class="c-mask"/>
           <rect x="76.5" y="304" width="128" height="60" rx="8" class="c-external" data-animate="node" style="--step:0" stroke-width="1.5"/>
@@ -6329,10 +6329,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="140.5" y="332" class="t-primary" font-size="13.3" font-weight="600" text-anchor="middle">Investigador</text>
-        <text data-detail="contexto" x="140.5" y="348" class="t-muted" font-size="10.5" text-anchor="middle">CLI local + navegador</text>
+        <text data-detail="context" x="140.5" y="348" class="t-muted" font-size="10.5" text-anchor="middle">CLI local + navegador</text>
         </g>
 
-        <g id="node-ta_cli" data-node-id="ta_cli" data-node-label="CLI de Trading Agent" tabindex="0" role="button" aria-label="Focus CLI de Trading Agent, Python · flujos locales, Trading Agent · repositorio independiente" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Python · flujos locales" data-node-tag="TA-01" data-node-context="Trading Agent · repositorio independiente">
+        <g id="node-ta_cli" data-node-id="ta_cli" data-node-label="Trading Agent CLI" tabindex="0" role="button" aria-label="Focus Trading Agent CLI, Python · local workflows, Trading Agent · independent repository" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Python · local workflows" data-node-tag="TA-01" data-node-context="Trading Agent · independent repository">
           <title>CLI de Trading Agent · Python · flujos locales · Trading Agent · repositorio independiente · TA-01</title>
           <rect x="384.9" y="78" width="240" height="72" rx="8" class="c-mask"/>
           <rect x="384.9" y="78" width="240" height="72" rx="8" class="c-backend" data-animate="node" style="--step:1" stroke-width="1.5"/>
@@ -6340,11 +6340,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="504.9" y="112" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">CLI de Trading Agent</text>
-        <text data-detail="contexto" x="504.9" y="128" class="t-muted" font-size="10.5" text-anchor="middle">Python · flujos locales</text>
+        <text data-detail="context" x="504.9" y="128" class="t-muted" font-size="10.5" text-anchor="middle">Python · flujos locales</text>
         <text data-detail="fine" x="504.9" y="142" class="t-backend" font-size="7" text-anchor="middle">TA-01</text>
         </g>
 
-        <g id="node-market_data" data-node-id="market_data" data-node-label="Capa de datos de mercado" tabindex="0" role="button" aria-label="Focus Capa de datos de mercado, adquirir · normalizar · calidad, Trading Agent · repositorio independiente" aria-pressed="false" data-node-kind="backend" data-node-sublabel="adquirir · normalizar · calidad" data-node-tag="TA-03 / TA-04" data-node-context="Trading Agent · repositorio independiente">
+        <g id="node-market_data" data-node-id="market_data" data-node-label="Market Data Layer" tabindex="0" role="button" aria-label="Focus Market Data Layer, acquire · normalize · quality, Trading Agent · independent repository" aria-pressed="false" data-node-kind="backend" data-node-sublabel="acquire · normalize · quality" data-node-tag="TA-03 / TA-04" data-node-context="Trading Agent · independent repository">
           <title>Capa de datos de mercado · adquirir · normalizar · calidad · Trading Agent · repositorio independiente · TA-03 / TA-04</title>
           <rect x="380.9" y="218" width="248" height="72" rx="8" class="c-mask"/>
           <rect x="380.9" y="218" width="248" height="72" rx="8" class="c-backend" data-animate="node" style="--step:2" stroke-width="1.5"/>
@@ -6352,11 +6352,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="504.9" y="252" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Capa de datos de mercado</text>
-        <text data-detail="contexto" x="504.9" y="268" class="t-muted" font-size="10.5" text-anchor="middle">adquirir · normalizar · calidad</text>
+        <text data-detail="context" x="504.9" y="268" class="t-muted" font-size="10.5" text-anchor="middle">adquirir · normalizar · calidad</text>
         <text data-detail="fine" x="504.9" y="282" class="t-backend" font-size="7" text-anchor="middle">TA-03 / TA-04</text>
         </g>
 
-        <g id="node-decision_engine" data-node-id="decision_engine" data-node-label="Simulación dirigida por eventos" tabindex="0" role="button" aria-label="Focus Simulación dirigida por eventos, estrategia · dimensionamiento · control final de Risk, Trading Agent · repositorio independiente" aria-pressed="false" data-node-kind="backend" data-node-sublabel="estrategia · dimensionamiento · control final de Risk" data-node-tag="TA-02 / TA-05 / TA-06" data-node-context="Trading Agent · repositorio independiente">
+        <g id="node-decision_engine" data-node-id="decision_engine" data-node-label="Event-driven Simulation" tabindex="0" role="button" aria-label="Focus Event-driven Simulation, strategy · sizing · final Risk gate, Trading Agent · independent repository" aria-pressed="false" data-node-kind="backend" data-node-sublabel="strategy · sizing · final Risk gate" data-node-tag="TA-02 / TA-05 / TA-06" data-node-context="Trading Agent · independent repository">
           <title>Simulación dirigida por eventos · estrategia · dimensionamiento · control final de Risk · Trading Agent · repositorio independiente · TA-02 / TA-05 / TA-06</title>
           <rect x="380.9" y="358" width="248" height="72" rx="8" class="c-mask"/>
           <rect x="380.9" y="358" width="248" height="72" rx="8" class="c-backend" data-animate="node" style="--step:3" stroke-width="1.5"/>
@@ -6364,11 +6364,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="504.9" y="392" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Simulación dirigida por eventos</text>
-        <text data-detail="contexto" x="504.9" y="408" class="t-muted" font-size="10.5" text-anchor="middle">estrategia · dimensionamiento · control final de Risk</text>
+        <text data-detail="context" x="504.9" y="408" class="t-muted" font-size="10.5" text-anchor="middle">estrategia · dimensionamiento · control final de Risk</text>
         <text data-detail="fine" x="504.9" y="422" class="t-backend" font-size="7" text-anchor="middle">TA-02 / TA-05 / TA-06</text>
         </g>
 
-        <g id="node-ta_store" data-node-id="ta_store" data-node-label="Almacén de auditoría SQLite" tabindex="0" role="button" aria-label="Focus Almacén de auditoría SQLite, eventos · decisiones · ejecuciones · informes, Trading Agent · repositorio independiente" aria-pressed="false" data-node-kind="database" data-node-sublabel="eventos · decisiones · ejecuciones · informes" data-node-tag="TA-07" data-node-context="Trading Agent · repositorio independiente">
+        <g id="node-ta_store" data-node-id="ta_store" data-node-label="SQLite Audit Store" tabindex="0" role="button" aria-label="Focus SQLite Audit Store, eventos · decisiones · ejecuciones · reports, Trading Agent · independent repository" aria-pressed="false" data-node-kind="database" data-node-sublabel="eventos · decisiones · ejecuciones · reports" data-node-tag="TA-07" data-node-context="Trading Agent · independent repository">
           <title>Almacén de auditoría SQLite · eventos · decisiones · ejecuciones · informes · Trading Agent · repositorio independiente · TA-07</title>
           <rect x="380.9" y="498" width="248" height="72" rx="8" class="c-mask"/>
           <rect x="380.9" y="498" width="248" height="72" rx="8" class="c-database" data-animate="node" style="--step:4" stroke-width="1.5"/>
@@ -6377,11 +6377,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="504.9" y="532" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Almacén de auditoría SQLite</text>
-        <text data-detail="contexto" x="504.9" y="548" class="t-muted" font-size="10.5" text-anchor="middle">eventos · decisiones · ejecuciones · informes</text>
+        <text data-detail="context" x="504.9" y="548" class="t-muted" font-size="10.5" text-anchor="middle">eventos · decisiones · ejecuciones · informes</text>
         <text data-detail="fine" x="504.9" y="562" class="t-database" font-size="7" text-anchor="middle">TA-07</text>
         </g>
 
-        <g id="node-ta_publisher" data-node-id="ta_publisher" data-node-label="Publicador de Broker Lab" tabindex="0" role="button" aria-label="Focus Publicador de Broker Lab, HTTP opcional · desactivado por defecto, Trading Agent · repositorio independiente" aria-pressed="false" data-node-kind="backend" data-node-sublabel="HTTP opcional · desactivado por defecto" data-node-tag="TA-08" data-node-context="Trading Agent · repositorio independiente">
+        <g id="node-ta_publisher" data-node-id="ta_publisher" data-node-label="Broker Lab Publisher" tabindex="0" role="button" aria-label="Focus Broker Lab Publisher, optional HTTP · disabled by default, Trading Agent · independent repository" aria-pressed="false" data-node-kind="backend" data-node-sublabel="optional HTTP · disabled by default" data-node-tag="TA-08" data-node-context="Trading Agent · independent repository">
           <title>Publicador de Broker Lab · HTTP opcional · desactivado por defecto · Trading Agent · repositorio independiente · TA-08</title>
           <rect x="680.9" y="498" width="240" height="72" rx="8" class="c-mask"/>
           <rect x="680.9" y="498" width="240" height="72" rx="8" class="c-backend" data-animate="node" style="--step:5" stroke-width="1.5"/>
@@ -6389,11 +6389,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="800.9" y="532" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Publicador de Broker Lab</text>
-        <text data-detail="contexto" x="800.9" y="548" class="t-muted" font-size="10.5" text-anchor="middle">HTTP opcional · desactivado por defecto</text>
+        <text data-detail="context" x="800.9" y="548" class="t-muted" font-size="10.5" text-anchor="middle">HTTP opcional · desactivado por defecto</text>
         <text data-detail="fine" x="800.9" y="562" class="t-backend" font-size="7" text-anchor="middle">TA-08</text>
         </g>
 
-        <g id="node-mcp_client" data-node-id="mcp_client" data-node-label="Cliente MCP" tabindex="0" role="button" aria-label="Focus Cliente MCP, proporciona solicitudes estructuradas, Architecture component" aria-pressed="false" data-node-kind="external" data-node-sublabel="proporciona solicitudes estructuradas" data-node-context="Architecture component">
+        <g id="node-mcp_client" data-node-id="mcp_client" data-node-label="MCP Client" tabindex="0" role="button" aria-label="Focus MCP Client, supplies structured requests, Architecture component" aria-pressed="false" data-node-kind="external" data-node-sublabel="supplies structured requests" data-node-context="Architecture component">
           <title>Cliente MCP · proporciona solicitudes estructuradas · componente de arquitectura</title>
           <rect x="48" y="460" width="185" height="60" rx="8" class="c-mask"/>
           <rect x="48" y="460" width="185" height="60" rx="8" class="c-external" data-animate="node" style="--step:6" stroke-width="1.5"/>
@@ -6402,10 +6402,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="140.5" y="488" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Cliente MCP</text>
-        <text data-detail="contexto" x="140.5" y="504" class="t-muted" font-size="10.5" text-anchor="middle">proporciona solicitudes estructuradas</text>
+        <text data-detail="context" x="140.5" y="504" class="t-muted" font-size="10.5" text-anchor="middle">proporciona solicitudes estructuradas</text>
         </g>
 
-        <g id="node-hub_auth" data-node-id="hub_auth" data-node-label="Control OAuth / permisos" tabindex="0" role="button" aria-label="Focus Control OAuth / permisos, emisor · audiencia · sujeto · permisos, Investment Hub · repositorio independiente" aria-pressed="false" data-node-kind="security" data-node-sublabel="emisor · audiencia · sujeto · permisos" data-node-tag="IH-05" data-node-context="Investment Hub · repositorio independiente">
+        <g id="node-hub_auth" data-node-id="hub_auth" data-node-label="OAuth / Scope Gate" tabindex="0" role="button" aria-label="Focus OAuth / Scope Gate, issuer · audience · subject · scopes, Investment Hub · independent repository" aria-pressed="false" data-node-kind="security" data-node-sublabel="issuer · audience · subject · scopes" data-node-tag="IH-05" data-node-context="Investment Hub · independent repository">
           <title>Control OAuth / permisos · emisor · audiencia · sujeto · permisos · Investment Hub · repositorio independiente · IH-05</title>
           <rect x="527.4" y="746" width="248" height="72" rx="8" class="c-mask"/>
           <rect x="527.4" y="746" width="248" height="72" rx="8" class="c-security" data-animate="node" style="--step:7" stroke-width="1.5"/>
@@ -6414,11 +6414,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="651.4" y="780" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Control OAuth / permisos</text>
-        <text data-detail="contexto" x="651.4" y="796" class="t-muted" font-size="10.5" text-anchor="middle">emisor · audiencia · sujeto · permisos</text>
+        <text data-detail="context" x="651.4" y="796" class="t-muted" font-size="10.5" text-anchor="middle">emisor · audiencia · sujeto · permisos</text>
         <text data-detail="fine" x="651.4" y="810" class="t-security" font-size="7" text-anchor="middle">IH-05</text>
         </g>
 
-        <g id="node-hub_mcp" data-node-id="hub_mcp" data-node-label="MCP de Investment Hub" tabindex="0" role="button" aria-label="Focus MCP de Investment Hub, herramientas controladas de lectura/escritura, Investment Hub · repositorio independiente" aria-pressed="false" data-node-kind="backend" data-node-sublabel="herramientas controladas de lectura/escritura" data-node-tag="IH-05 / IH-06" data-node-context="Investment Hub · repositorio independiente">
+        <g id="node-hub_mcp" data-node-id="hub_mcp" data-node-label="Investment Hub MCP" tabindex="0" role="button" aria-label="Focus Investment Hub MCP, controlled read/write tools, Investment Hub · independent repository" aria-pressed="false" data-node-kind="backend" data-node-sublabel="controlled read/write tools" data-node-tag="IH-05 / IH-06" data-node-context="Investment Hub · independent repository">
           <title>MCP de Investment Hub · herramientas controladas de lectura/escritura · Investment Hub · repositorio independiente · IH-05 / IH-06</title>
           <rect x="527.4" y="886" width="248" height="72" rx="8" class="c-mask"/>
           <rect x="527.4" y="886" width="248" height="72" rx="8" class="c-backend" data-animate="node" style="--step:8" stroke-width="1.5"/>
@@ -6426,11 +6426,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="651.4" y="920" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">MCP de Investment Hub</text>
-        <text data-detail="contexto" x="651.4" y="936" class="t-muted" font-size="10.5" text-anchor="middle">herramientas controladas de lectura/escritura</text>
+        <text data-detail="context" x="651.4" y="936" class="t-muted" font-size="10.5" text-anchor="middle">herramientas controladas de lectura/escritura</text>
         <text data-detail="fine" x="651.4" y="950" class="t-backend" font-size="7" text-anchor="middle">IH-05 / IH-06</text>
         </g>
 
-        <g id="node-hub_api" data-node-id="hub_api" data-node-label="Límites de API de Hub" tabindex="0" role="button" aria-label="Focus Límites de API de Hub, Broker Lab + Intelligence, Investment Hub · repositorio independiente" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Broker Lab + Intelligence" data-node-tag="IH-02 / IH-04" data-node-context="Investment Hub · repositorio independiente">
+        <g id="node-hub_api" data-node-id="hub_api" data-node-label="Hub API Boundaries" tabindex="0" role="button" aria-label="Focus Hub API Boundaries, Broker Lab + Intelligence, Investment Hub · independent repository" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Broker Lab + Intelligence" data-node-tag="IH-02 / IH-04" data-node-context="Investment Hub · independent repository">
           <title>Límites de API de Hub · Broker Lab + Intelligence · Investment Hub · repositorio independiente · IH-02 / IH-04</title>
           <rect x="527.4" y="1026" width="248" height="72" rx="8" class="c-mask"/>
           <rect x="527.4" y="1026" width="248" height="72" rx="8" class="c-backend" data-animate="node" style="--step:6" stroke-width="1.5"/>
@@ -6438,11 +6438,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="651.4" y="1060" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Límites de API de Hub</text>
-        <text data-detail="contexto" x="651.4" y="1076" class="t-muted" font-size="10.5" text-anchor="middle">Broker Lab + Intelligence</text>
+        <text data-detail="context" x="651.4" y="1076" class="t-muted" font-size="10.5" text-anchor="middle">Broker Lab + Intelligence</text>
         <text data-detail="fine" x="651.4" y="1090" class="t-backend" font-size="7" text-anchor="middle">IH-02 / IH-04</text>
         </g>
 
-        <g id="node-hub_store" data-node-id="hub_store" data-node-label="Repositorios Supabase" tabindex="0" role="button" aria-label="Focus Repositorios Supabase, proyecciones privadas + historial, Investment Hub · repositorio independiente" aria-pressed="false" data-node-kind="database" data-node-sublabel="proyecciones privadas + historial" data-node-tag="IH-02 / IH-04" data-node-context="Investment Hub · repositorio independiente">
+        <g id="node-hub_store" data-node-id="hub_store" data-node-label="Supabase Repositories" tabindex="0" role="button" aria-label="Focus Supabase Repositories, private projections + history, Investment Hub · independent repository" aria-pressed="false" data-node-kind="database" data-node-sublabel="private projections + history" data-node-tag="IH-02 / IH-04" data-node-context="Investment Hub · independent repository">
           <title>Repositorios Supabase · proyecciones privadas + historial · Investment Hub · repositorio independiente · IH-02 / IH-04</title>
           <rect x="527.4" y="1166" width="248" height="72" rx="8" class="c-mask"/>
           <rect x="527.4" y="1166" width="248" height="72" rx="8" class="c-database" data-animate="node" style="--step:10" stroke-width="1.5"/>
@@ -6451,11 +6451,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="651.4" y="1200" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Repositorios Supabase</text>
-        <text data-detail="contexto" x="651.4" y="1216" class="t-muted" font-size="10.5" text-anchor="middle">proyecciones privadas + historial</text>
+        <text data-detail="context" x="651.4" y="1216" class="t-muted" font-size="10.5" text-anchor="middle">proyecciones privadas + historial</text>
         <text data-detail="fine" x="651.4" y="1230" class="t-database" font-size="7" text-anchor="middle">IH-02 / IH-04</text>
         </g>
 
-        <g id="node-hub_ui" data-node-id="hub_ui" data-node-label="PWA de Investment Hub" tabindex="0" role="button" aria-label="Focus PWA de Investment Hub, vistas autenticadas + Lab, Investment Hub · repositorio independiente" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="vistas autenticadas + Lab" data-node-tag="IH-03" data-node-context="Investment Hub · repositorio independiente">
+        <g id="node-hub_ui" data-node-id="hub_ui" data-node-label="Investment Hub PWA" tabindex="0" role="button" aria-label="Focus Investment Hub PWA, authenticated views + Lab, Investment Hub · independent repository" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="authenticated views + Lab" data-node-tag="IH-03" data-node-context="Investment Hub · independent repository">
           <title>PWA de Investment Hub · vistas autenticadas + Lab · Investment Hub · repositorio independiente · IH-03</title>
           <rect x="527.4" y="1306" width="248" height="72" rx="8" class="c-mask"/>
           <rect x="527.4" y="1306" width="248" height="72" rx="8" class="c-frontend" data-animate="node" style="--step:11" stroke-width="1.5"/>
@@ -6466,89 +6466,89 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="651.4" y="1340" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">PWA de Investment Hub</text>
-        <text data-detail="contexto" x="651.4" y="1356" class="t-muted" font-size="10.5" text-anchor="middle">vistas autenticadas + Lab</text>
+        <text data-detail="context" x="651.4" y="1356" class="t-muted" font-size="10.5" text-anchor="middle">vistas autenticadas + Lab</text>
         <text data-detail="fine" x="651.4" y="1370" class="t-frontend" font-size="7" text-anchor="middle">IH-03</text>
         </g>
 
         <!-- Connection labels -->
-        <g data-detail="contexto" data-edge-from="researcher" data-edge-to="ta_cli" data-edge-label="ejecutar flujo local" data-edge-key="0" data-edge-id="research-ta">
+        <g data-detail="context" data-edge-from="researcher" data-edge-to="ta_cli" data-edge-label="run local workflow" data-edge-key="0" data-edge-id="research-ta">
           <rect x="238.5" y="114" width="96.39999999999999" height="14" rx="3" class="c-mask"/>
           <text x="286.7" y="124" class="t-edge-emphasis" font-size="10" font-weight="500" textLength="92.39999999999999" lengthAdjust="spacingAndGlyphs" text-anchor="middle">ejecutar flujo local</text>
         </g>
-        <g data-detail="contexto" data-edge-from="ta_cli" data-edge-to="market_data" data-edge-label="entrada explícita de adquisición / reproducción" data-edge-key="1" data-edge-id="ta-data">
+        <g data-detail="context" data-edge-from="ta_cli" data-edge-to="market_data" data-edge-label="explicit acquisition / replay input" data-edge-key="1" data-edge-id="ta-data">
           <rect x="506.992715231789" y="177" width="178" height="14" rx="3" class="c-mask"/>
           <text x="595.992715231789" y="187" class="t-edge-default" font-size="10" font-weight="500" textLength="174" lengthAdjust="spacingAndGlyphs" text-anchor="middle">entrada explícita de adquisición / reproducción</text>
         </g>
-        <g data-detail="contexto" data-edge-from="market_data" data-edge-to="decision_engine" data-edge-label="M1 usa fixture; la ruta normalizada es independiente" data-edge-key="2" data-edge-id="data-engine">
+        <g data-detail="context" data-edge-from="market_data" data-edge-to="decision_engine" data-edge-label="M1 uses fixture; normalized path is separate" data-edge-key="2" data-edge-id="data-engine">
           <rect x="506.4761589404" y="317" width="221.2" height="14" rx="3" class="c-mask"/>
-          <text x="617.0761589404" y="327" class="t-edge-dashed" font-size="10" font-weight="500" textLength="217.2" lengthAdjust="spacingAndGlyphs" text-anchor="middle">M1 usa fixture; la ruta normalizada es independiente</text>
+          <text x="617.0761589404" y="327" class="t-edge-dashed" font-size="10" font-weight="500" textLength="217.2" lengthAdjust="spacingAndGlyphs" text-anchor="middle">M1 usa un fixture; la ruta normalizada es independiente</text>
         </g>
-        <g data-detail="contexto" data-edge-from="decision_engine" data-edge-to="ta_store" data-edge-label="hechos SQLite + informe" data-edge-key="3" data-edge-id="engine-store">
+        <g data-detail="context" data-edge-from="decision_engine" data-edge-to="ta_store" data-edge-label="hechos SQLite + informe" data-edge-key="3" data-edge-id="engine-store">
           <rect x="388.1" y="457" width="110.8" height="14" rx="3" class="c-mask"/>
           <text x="443.5" y="467" class="t-edge-default" font-size="10" font-weight="500" textLength="106.8" lengthAdjust="spacingAndGlyphs" text-anchor="middle">hechos SQLite + informe</text>
         </g>
-        <g data-detail="contexto" data-edge-from="decision_engine" data-edge-to="ta_publisher" data-edge-label="snapshot de simulación forward" data-edge-key="4" data-edge-id="engine-publisher">
+        <g data-detail="context" data-edge-from="decision_engine" data-edge-to="ta_publisher" data-edge-label="snapshot de simulación forward" data-edge-key="4" data-edge-id="engine-publisher">
           <rect x="631.3188679245266" y="397.97196261682245" width="139.6" height="14" rx="3" class="c-mask"/>
           <text x="701.1188679245265" y="407.97196261682245" class="t-edge-dashed" font-size="10" font-weight="500" textLength="135.6" lengthAdjust="spacingAndGlyphs" text-anchor="middle">snapshot de simulación forward</text>
         </g>
-        <g data-detail="contexto" data-edge-from="ta_publisher" data-edge-to="hub_api" data-edge-label="candidato HTTPS preparado · no se muestra conexión activa" data-edge-key="5" data-edge-id="publisher-hub">
+        <g data-detail="context" data-edge-from="ta_publisher" data-edge-to="hub_api" data-edge-label="prepared HTTPS candidate · no live link shown" data-edge-key="5" data-edge-id="publisher-hub">
           <rect x="809.0792452830163" y="808" width="226" height="14" rx="3" class="c-mask"/>
           <text x="922.0792452830163" y="818" class="t-edge-dashed" font-size="10" font-weight="500" textLength="222" lengthAdjust="spacingAndGlyphs" text-anchor="middle">candidato HTTPS preparado · no se muestra conexión activa</text>
         </g>
-        <g data-detail="contexto" data-edge-from="mcp_client" data-edge-to="hub_auth" data-edge-label="token bearer OAuth" data-edge-key="6" data-edge-id="client-auth">
+        <g data-detail="context" data-edge-from="mcp_client" data-edge-to="hub_auth" data-edge-label="OAuth bearer token" data-edge-key="6" data-edge-id="client-auth">
           <rect x="324" y="742" width="96.39999999999999" height="14" rx="3" class="c-mask"/>
           <text x="372.2" y="752" class="t-edge-security" font-size="10" font-weight="500" textLength="92.39999999999999" lengthAdjust="spacingAndGlyphs" text-anchor="middle">token bearer OAuth</text>
         </g>
-        <g data-detail="contexto" data-edge-from="hub_auth" data-edge-to="hub_mcp" data-edge-label="identidad verificada + permisos" data-edge-key="7" data-edge-id="auth-mcp">
+        <g data-detail="context" data-edge-from="hub_auth" data-edge-to="hub_mcp" data-edge-label="identidad verificada + permisos" data-edge-key="7" data-edge-id="auth-mcp">
           <rect x="510.6" y="845" width="134.8" height="14" rx="3" class="c-mask"/>
           <text x="578" y="855" class="t-edge-security" font-size="10" font-weight="500" textLength="130.8" lengthAdjust="spacingAndGlyphs" text-anchor="middle">identidad verificada + permisos</text>
         </g>
-        <g data-detail="contexto" data-edge-from="hub_mcp" data-edge-to="hub_api" data-edge-label="entrada estructurada a herramienta" data-edge-key="8" data-edge-id="mcp-api">
+        <g data-detail="context" data-edge-from="hub_mcp" data-edge-to="hub_api" data-edge-label="entrada estructurada a herramienta" data-edge-key="8" data-edge-id="mcp-api">
           <rect x="527.6" y="985" width="110.8" height="14" rx="3" class="c-mask"/>
           <text x="583" y="995" class="t-edge-default" font-size="10" font-weight="500" textLength="106.8" lengthAdjust="spacingAndGlyphs" text-anchor="middle">entrada estructurada a herramienta</text>
         </g>
-        <g data-detail="contexto" data-edge-from="hub_api" data-edge-to="hub_store" data-edge-label="persistirencia validada" data-edge-key="9" data-edge-id="api-db">
+        <g data-detail="context" data-edge-from="hub_api" data-edge-to="hub_store" data-edge-label="persistencia validada" data-edge-key="9" data-edge-id="api-db">
           <rect x="534.6" y="1125" width="110.8" height="14" rx="3" class="c-mask"/>
-          <text x="590" y="1135" class="t-edge-default" font-size="10" font-weight="500" textLength="106.8" lengthAdjust="spacingAndGlyphs" text-anchor="middle">persistirencia validada</text>
+          <text x="590" y="1135" class="t-edge-default" font-size="10" font-weight="500" textLength="106.8" lengthAdjust="spacingAndGlyphs" text-anchor="middle">persistencia validada</text>
         </g>
-        <g data-detail="contexto" data-edge-from="hub_store" data-edge-to="hub_ui" data-edge-label="modelos de lectura" data-edge-key="10" data-edge-id="db-ui">
+        <g data-detail="context" data-edge-from="hub_store" data-edge-to="hub_ui" data-edge-label="modelos de lectura" data-edge-key="10" data-edge-id="db-ui">
           <rect x="582.6" y="1265" width="62.8" height="14" rx="3" class="c-mask"/>
           <text x="614" y="1275" class="t-edge-default" font-size="10" font-weight="500" textLength="58.8" lengthAdjust="spacingAndGlyphs" text-anchor="middle">modelos de lectura</text>
         </g>
 
         <!-- Boundary labels (foreground masks keep routes out of titles) -->
-        <g data-graph-role="structural-frame-label" data-composition-frame-id="0" data-composition-frame-kind="region" data-composition-frame-label="Trading Agent · repositorio independiente">
+        <g data-graph-role="structural-frame-label" data-composition-frame-id="0" data-composition-frame-kind="region" data-composition-frame-label="Trading Agent · independent repository">
           <rect data-graph-role="structural-frame-label-mask" x="354.9" y="58" width="215.2" height="16" rx="3" class="c-mask"/>
           <text data-boundary-label="" x="358.9" y="71" class="t-cloud" font-size="9" font-weight="600">Trading Agent · repositorio independiente</text>
         </g>
 
-        <g data-graph-role="structural-frame-label" data-composition-frame-id="1" data-composition-frame-kind="region" data-composition-frame-label="Investment Hub · repositorio independiente">
+        <g data-graph-role="structural-frame-label" data-composition-frame-id="1" data-composition-frame-kind="region" data-composition-frame-label="Investment Hub · independent repository">
           <rect data-graph-role="structural-frame-label-mask" x="501.4" y="726" width="220.6" height="16" rx="3" class="c-mask"/>
           <text data-boundary-label="" x="505.4" y="739" class="t-cloud" font-size="9" font-weight="600">Investment Hub · repositorio independiente</text>
         </g>
 
         <!-- Legend -->
         <g data-legend="" data-legend-bridge="">
-          <text x="40" y="1430" class="t-primary" font-size="12" font-weight="650">Legend</text>
+          <text x="40" y="1430" class="t-primary" font-size="12" font-weight="650">Leyenda</text>
           <g data-legend-semantic-kind="frontend" data-legend-kind="frontend" data-legend-label="Frontend" data-legend-x="40" data-legend-baseline="1450" data-legend-width="93">
             <rect x="40" y="1441" width="16" height="10" rx="2.5" class="c-frontend" stroke-width="1"/>
-            <text x="62" y="1450" class="t-muted" font-size="10" font-weight="500">Frontend</text>
+            <text x="62" y="1450" class="t-muted" font-size="10" font-weight="500">Interfaz</text>
           </g>
           <g data-legend-semantic-kind="backend" data-legend-kind="backend" data-legend-label="Backend" data-legend-x="155" data-legend-baseline="1450" data-legend-width="87">
             <rect x="155" y="1441" width="16" height="10" rx="2.5" class="c-backend" stroke-width="1"/>
-            <text x="177" y="1450" class="t-muted" font-size="10" font-weight="500">Backend</text>
+            <text x="177" y="1450" class="t-muted" font-size="10" font-weight="500">Servidor</text>
           </g>
           <g data-legend-semantic-kind="database" data-legend-kind="database" data-legend-label="Database" data-legend-x="264" data-legend-baseline="1450" data-legend-width="93">
             <rect x="264" y="1441" width="16" height="10" rx="2.5" class="c-database" stroke-width="1"/>
-            <text x="286" y="1450" class="t-muted" font-size="10" font-weight="500">Database</text>
+            <text x="286" y="1450" class="t-muted" font-size="10" font-weight="500">Base de datos</text>
           </g>
           <g data-legend-semantic-kind="security" data-legend-kind="security" data-legend-label="Security" data-legend-x="379" data-legend-baseline="1450" data-legend-width="93">
             <rect x="379" y="1441" width="16" height="10" rx="2.5" class="c-security" stroke-width="1"/>
-            <text x="401" y="1450" class="t-muted" font-size="10" font-weight="500">Security</text>
+            <text x="401" y="1450" class="t-muted" font-size="10" font-weight="500">Seguridad</text>
           </g>
           <g data-legend-semantic-kind="external" data-legend-kind="external" data-legend-label="External" data-legend-x="494" data-legend-baseline="1450" data-legend-width="93">
             <rect x="494" y="1441" width="16" height="10" rx="2.5" class="c-external" stroke-width="1"/>
-            <text x="516" y="1450" class="t-muted" font-size="10" font-weight="500">External</text>
+            <text x="516" y="1450" class="t-muted" font-size="10" font-weight="500">Externo</text>
           </g>
         </g>
       </svg>
@@ -6556,101 +6556,101 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <div class="diagram-guide no-print" id="diagram-guide" hidden role="dialog" aria-modal="false" aria-labelledby="diagram-guide-title">
         <div class="diagram-guide-head">
           <span>
-            <span class="diagram-guide-eyebrow">Diagram guide</span>
-            <strong class="diagram-guide-title" id="diagram-guide-title">Explore this system</strong>
+            <span class="diagram-guide-eyebrow">Guía del diagrama</span>
+            <strong class="diagram-guide-title" id="diagram-guide-title">Explorar este sistema</strong>
           </span>
-          <button class="diagram-guide-close" id="diagram-guide-close" type="button" aria-label="Close diagram guide">&#215;</button>
+          <button class="diagram-guide-close" id="diagram-guide-close" type="button" aria-label="Cerrar la guía del diagrama">&#215;</button>
         </div>
-        <p class="diagram-guide-stats" id="diagram-guide-stats">Inspecting compiled semantics</p>
-        <div class="diagram-guide-actions" id="diagram-guide-actions" role="group" aria-label="Diagram exploration actions">
-          <button class="diagram-guide-action" type="button" data-guide-action="find" aria-label="Find any node">
+        <p class="diagram-guide-stats" id="diagram-guide-stats">Inspección de semántica compilada</p>
+        <div class="diagram-guide-actions" id="diagram-guide-actions" role="group" aria-label="Acciones de exploración del diagrama">
+          <button class="diagram-guide-action" type="button" data-guide-action="find" aria-label="Buscar cualquier nodo">
             <span class="diagram-guide-index" aria-hidden="true">01</span>
-            <span class="diagram-guide-action-copy"><strong>Find any node</strong><small>Search labels, responsibilities, kinds, and stable IDs.</small></span>
+            <span class="diagram-guide-action-copy"><strong>Buscar cualquier nodo</strong><small>Buscar etiquetas, responsabilidades, tipos e identificadores estables.</small></span>
             <kbd aria-hidden="true">/</kbd>
           </button>
-          <button class="diagram-guide-action" type="button" data-guide-action="route" aria-label="Trace a directed route">
+          <button class="diagram-guide-action" type="button" data-guide-action="route" aria-label="Trazar una ruta dirigida">
             <span class="diagram-guide-index" aria-hidden="true">02</span>
-            <span class="diagram-guide-action-copy"><strong>Trace a route</strong><small>Ask how two semantic nodes connect in authored direction.</small></span>
+            <span class="diagram-guide-action-copy"><strong>Seguir una ruta</strong><small>Consultar cómo se conectan dos nodos semánticos según la dirección definida.</small></span>
             <kbd aria-hidden="true">R</kbd>
           </button>
-          <button class="diagram-guide-action" type="button" data-guide-action="map" aria-label="See the whole system">
+          <button class="diagram-guide-action" type="button" data-guide-action="map" aria-label="Ver todo el sistema">
             <span class="diagram-guide-index" aria-hidden="true">03</span>
-            <span class="diagram-guide-action-copy"><strong>See the whole system</strong><small>Open Semantic Radar with a live viewport and stable nodes.</small></span>
+            <span class="diagram-guide-action-copy"><strong>Ver el sistema completo</strong><small>Abrir Semantic Radar con una vista activa y nodos estables.</small></span>
             <kbd aria-hidden="true">M</kbd>
           </button>
-          <button class="diagram-guide-action" type="button" data-guide-action="lens" aria-label="Compare semantic kinds">
+          <button class="diagram-guide-action" type="button" data-guide-action="lens" aria-label="Comparar tipos semánticos">
             <span class="diagram-guide-index" aria-hidden="true">04</span>
-            <span class="diagram-guide-action-copy"><strong>Compare semantic kinds</strong><small>Count roles, reveal their traffic, and compare direct authored links.</small></span>
+            <span class="diagram-guide-action-copy"><strong>Comparar tipos semánticos</strong><small>Contar funciones, mostrar su tráfico y comparar relaciones directas definidas.</small></span>
             <kbd aria-hidden="true">L</kbd>
           </button>
-          <button class="diagram-guide-action" type="button" data-guide-action="present" aria-label="Enter presentation stage">
+          <button class="diagram-guide-action" type="button" data-guide-action="present" aria-label="Entrar al modo presentación">
             <span class="diagram-guide-index" aria-hidden="true">05</span>
-            <span class="diagram-guide-action-copy"><strong>Enter Presentation Stage</strong><small>Give the live diagram the viewport without changing export.</small></span>
+            <span class="diagram-guide-action-copy"><strong>Entrar en modo presentación</strong><small>Ampliar el diagrama en pantalla sin cambiar la exportación.</small></span>
             <kbd aria-hidden="true">F</kbd>
           </button>
         </div>
-        <div class="diagram-guide-shortcuts" aria-label="Additional keyboard shortcuts">
-          <span><kbd>E</kbd> Export</span><span><kbd>T</kbd> Theme</span><span><kbd>S</kbd> Style</span><span><kbd>0</kbd> Reset</span><span><kbd>+</kbd> Zoom in</span><span><kbd>-</kbd> Zoom out</span><span><kbd>Esc</kbd> Close</span>
+        <div class="diagram-guide-shortcuts" aria-label="Atajos de teclado adicionales">
+          <span><kbd>E</kbd> Exportar</span><span><kbd>T</kbd> Tema</span><span><kbd>S</kbd> Estilo</span><span><kbd>0</kbd> Restablecer</span><span><kbd>+</kbd> Acercar</span><span><kbd>-</kbd> Alejar</span><span><kbd>Esc</kbd> Cerrar</span>
         </div>
         <p class="diagram-guide-feedback" id="diagram-guide-feedback" aria-live="polite"></p>
-        <a class="diagram-guide-credit" href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer"><span>Find Archify useful? A star on GitHub helps</span><span class="diagram-guide-credit-link"><span class="diagram-guide-star" aria-hidden="true"></span>Star <span aria-hidden="true">&#8599;</span></span></a>
+        <a class="diagram-guide-credit" href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer"><span>¿Te resulta útil Archify? Una estrella en GitHub ayuda</span><span class="diagram-guide-credit-link"><span class="diagram-guide-star" aria-hidden="true"></span>Star <span aria-hidden="true">&#8599;</span></span></a>
       </div>
       <div class="node-finder no-print" id="node-finder" hidden role="dialog" aria-modal="false" aria-labelledby="node-finder-title">
         <div class="node-finder-head">
-          <strong id="node-finder-title">Find a node</strong>
-          <button class="node-finder-close" id="node-finder-close" type="button" aria-label="Close node finder">&#215;</button>
+          <strong id="node-finder-title">Buscar un nodo</strong>
+          <button class="node-finder-close" id="node-finder-close" type="button" aria-label="Cerrar el buscador de nodos">&#215;</button>
         </div>
         <div class="node-finder-search">
           <span aria-hidden="true">&#8981;</span>
-          <input class="node-finder-input" id="node-finder-input" type="search" autocomplete="off" spellcheck="false" placeholder="Search labels or IDs" aria-label="Search diagram nodes" aria-describedby="node-finder-status">
+          <input class="node-finder-input" id="node-finder-input" type="search" autocomplete="off" spellcheck="false" placeholder="Buscar etiquetas o IDs" aria-label="Buscar nodos del diagrama" aria-describedby="node-finder-status">
           <kbd aria-hidden="true">/</kbd>
         </div>
-        <div class="node-finder-results" id="node-finder-results" role="group" aria-label="Diagram nodes"></div>
-        <p class="node-finder-empty" id="node-finder-empty" hidden>No matching nodes</p>
+        <div class="node-finder-results" id="node-finder-results" role="group" aria-label="Nodos del diagrama"></div>
+        <p class="node-finder-empty" id="node-finder-empty" hidden>No hay nodos coincidentes</p>
         <p class="node-finder-status" id="node-finder-status" aria-live="polite"></p>
       </div>
       <div class="focus-chip relationship-lens no-print" id="focus-chip" hidden role="region" aria-labelledby="relationship-lens-title">
         <div class="relationship-lens-head">
-          <button class="relationship-lens-drag-handle" id="btn-focus-move" type="button" data-focus-drag-handle aria-label="Move semantic passport. Drag, use arrow keys, or press Home to reset." title="Move semantic passport. Drag, use arrow keys, or press Home to reset."></button>
+          <button class="relationship-lens-drag-handle" id="btn-focus-move" type="button" data-focus-drag-handle aria-label="Mover el pasaporte semántico. Arrastra, usa las flechas o pulsa Inicio para restablecer." title="Mover el pasaporte semántico. Arrastra, usa las flechas o pulsa Inicio para restablecer."></button>
           <div class="relationship-lens-copy">
-            <span class="relationship-lens-eyebrow">Semantic passport</span>
+            <span class="relationship-lens-eyebrow">Ficha semántica</span>
             <strong class="relationship-lens-title" id="relationship-lens-title"><span id="focus-label"></span></strong>
             <span class="semantic-passport-detail" id="focus-detail" hidden></span>
-            <div class="semantic-passport-meta" id="focus-passport-meta" aria-label="Node metadata">
+            <div class="semantic-passport-meta" id="focus-passport-meta" aria-label="Metadatos del nodo">
               <span id="focus-kind" data-passport="kind"></span>
-              <span id="focus-contexto" data-passport="contexto" hidden></span>
+              <span id="focus-context" data-passport="context" hidden></span>
               <span id="focus-tag" data-passport="tag" hidden></span>
               <span id="focus-brand" data-passport="brand" hidden></span>
               <code id="focus-id" data-passport="id"></code>
             </div>
-            <div class="semantic-passport-evidence" id="focus-evidence" hidden aria-label="Verified source evidence">
+            <div class="semantic-passport-evidence" id="focus-evidence" hidden aria-label="Evidencia de fuente verificada">
               <div class="semantic-passport-evidence-head">
-                <span class="semantic-passport-evidence-status">Verified source</span>
+                <span class="semantic-passport-evidence-status">Fuente verificada</span>
                 <a class="semantic-passport-repository" id="focus-repository" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"></a>
               </div>
               <div class="semantic-passport-evidence-links" id="focus-evidence-links"></div>
             </div>
             <div class="semantic-passport-drilldowns" id="focus-drilldowns" hidden>
-              <span class="semantic-passport-drilldowns-label">Child diagrams</span>
-              <div class="semantic-passport-drilldowns-list" id="focus-drilldowns-list" role="group" aria-label="Open a child diagram"></div>
-              <small class="semantic-passport-drilldowns-hint">Ctrl+click or double-click opens the first entry</small>
+              <span class="semantic-passport-drilldowns-label">Diagramaas secundarios</span>
+              <div class="semantic-passport-drilldowns-list" id="focus-drilldowns-list" role="group" aria-label="Abrir un diagrama secundario"></div>
+              <small class="semantic-passport-drilldowns-hint">Ctrl+clic o doble clic abre la primera entrada</small>
             </div>
             <span class="relationship-lens-summary" id="focus-summary" aria-live="polite"></span>
             <div class="semantic-passport-reach" id="focus-reach" hidden>
-              <span class="semantic-passport-reach-label">Authored reach</span>
-              <div class="semantic-passport-reach-actions" role="group" aria-label="Trace authored reachability">
-                <button id="btn-reach-upstream" type="button" aria-label="Trace upstream authored reachability" aria-pressed="false">
-                  <span>Upstream</span><strong id="focus-reach-upstream-count">0</strong>
+              <span class="semantic-passport-reach-label">Alcance definido</span>
+              <div class="semantic-passport-reach-actions" role="group" aria-label="Trazar la alcanzabilidad definida">
+                <button id="btn-reach-upstream" type="button" aria-label="Trazar la alcanzabilidad definida ascendente" aria-pressed="false">
+                  <span>Antecesores</span><strong id="focus-reach-upstream-count">0</strong>
                 </button>
-                <button id="btn-reach-downstream" type="button" aria-label="Trace downstream authored reachability" aria-pressed="false">
-                  <span>Downstream</span><strong id="focus-reach-downstream-count">0</strong>
+                <button id="btn-reach-downstream" type="button" aria-label="Trazar la alcanzabilidad definida descendente" aria-pressed="false">
+                  <span>Descendientes</span><strong id="focus-reach-downstream-count">0</strong>
                 </button>
               </div>
               <small class="semantic-passport-reach-status" id="focus-reach-status" hidden aria-live="polite"></small>
             </div>
             <div class="semantic-passport-payload" id="focus-payload" hidden role="group" aria-labelledby="focus-payload-title">
               <div class="semantic-passport-payload-head">
-                <span class="semantic-passport-payload-label" id="focus-payload-title">Payload</span>
+                <span class="semantic-passport-payload-label" id="focus-payload-title">Contenido</span>
                 <span class="semantic-passport-payload-role" id="focus-payload-role" hidden></span>
                 <code class="semantic-passport-payload-type" id="focus-payload-type" hidden></code>
               </div>
@@ -6660,93 +6660,93 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             </div>
           </div>
           <div class="relationship-lens-actions">
-            <button id="btn-focus-clear" type="button" aria-label="Close semantic passport" title="Close">&#215;</button>
-            <button id="btn-focus-copy" type="button" aria-label="Copy link to focused node">Copy link</button>
-            <button id="btn-focus-explain" type="button" hidden aria-label="Show the explanation for this node">Explain</button>
-            <button id="btn-focus-relations" type="button" aria-label="Show connected relationships" aria-expanded="false" aria-controls="relationship-lens-list">Relations</button>
+            <button id="btn-focus-clear" type="button" aria-label="Cerrar el pasaporte semántico" title="Cerrar">&#215;</button>
+            <button id="btn-focus-copy" type="button" aria-label="Copiar enlace al nodo enfocado">Copiar enlace</button>
+            <button id="btn-focus-explain" type="button" hidden aria-label="Mostrar la explicación de este nodo">Explicar</button>
+            <button id="btn-focus-relations" type="button" aria-label="Mostrar relaciones conectadas" aria-expanded="false" aria-controls="relationship-lens-list">Relaciones</button>
           </div>
         </div>
-        <div class="relationship-lens-list" id="relationship-lens-list" aria-label="Connected relationships"></div>
+        <div class="relationship-lens-list" id="relationship-lens-list" aria-label="Relaciones conectadas"></div>
         <div class="semantic-passport-explanation" id="focus-explanation" hidden>
-          <span class="semantic-passport-explanation-eyebrow">Explanation</span>
+          <span class="semantic-passport-explanation-eyebrow">Explicación</span>
           <strong class="semantic-passport-explanation-title" id="focus-explanation-title"></strong>
           <div class="semantic-passport-explanation-body" id="focus-explanation-body" tabindex="0" aria-labelledby="focus-explanation-title"></div>
-          <button class="semantic-passport-explanation-back" id="focus-explanation-back" type="button">Back to passport</button>
+          <button class="semantic-passport-explanation-back" id="focus-explanation-back" type="button">Volver a la ficha</button>
         </div>
       </div>
       <div class="route-probe no-print" id="route-probe" hidden role="region" aria-labelledby="route-probe-title" data-state="idle">
         <div class="route-probe-head">
           <span class="route-probe-copy">
-            <span class="route-probe-eyebrow">Path</span>
-            <strong class="route-probe-title" id="route-probe-title">Click where the path starts</strong>
+            <span class="route-probe-eyebrow">Ruta</span>
+            <strong class="route-probe-title" id="route-probe-title">Haz clic donde comienza la ruta</strong>
           </span>
           <span class="route-probe-actions">
-            <button class="route-probe-find" id="route-probe-find" type="button" aria-label="Find a route start" data-node-finder-trigger>Find start</button>
-            <button class="route-probe-copy-link" id="route-probe-copy" type="button" aria-label="Copy link to traced route" hidden>Copy link</button>
-            <button id="route-probe-clear" type="button" aria-label="Clear route probe">Clear</button>
+            <button class="route-probe-find" id="route-probe-find" type="button" aria-label="Buscar un inicio de ruta" data-node-finder-trigger>Buscar inicio</button>
+            <button class="route-probe-copy-link" id="route-probe-copy" type="button" aria-label="Copiar enlace a la ruta trazada" hidden>Copiar enlace</button>
+            <button id="route-probe-clear" type="button" aria-label="Borrar la sonda de ruta">Limpiar</button>
           </span>
         </div>
-        <div class="route-probe-path" id="route-probe-path" aria-label="Path">
-          <span class="route-probe-placeholder">Click two nodes on the diagram</span>
+        <div class="route-probe-path" id="route-probe-path" aria-label="Ruta">
+          <span class="route-probe-placeholder">Haz clic en dos nodos del diagrama</span>
         </div>
-        <div class="route-journey-controls" id="route-journey-controls" hidden role="group" aria-label="Route journey controls" data-playing="false">
-          <button id="route-journey-prev" type="button" aria-label="Previous route position" title="Previous route position">&#8592;</button>
-          <button class="route-journey-play" id="route-journey-play" type="button" aria-label="Play route journey" aria-pressed="false" title="Play route journey">
+        <div class="route-journey-controls" id="route-journey-controls" hidden role="group" aria-label="Controles del recorrido de la ruta" data-playing="false">
+          <button id="route-journey-prev" type="button" aria-label="Posición anterior de la ruta" title="Posición anterior de la ruta">&#8592;</button>
+          <button class="route-journey-play" id="route-journey-play" type="button" aria-label="Reproducir el recorrido de la ruta" aria-pressed="false" title="Reproducir el recorrido de la ruta">
             <span id="route-journey-play-icon" aria-hidden="true">&#9654;</span>
-            <span id="route-journey-play-label">Journey</span>
+            <span id="route-journey-play-label">Recorrido</span>
           </button>
-          <button id="route-journey-next" type="button" aria-label="Next route position" title="Next route position">&#8594;</button>
-          <button class="route-journey-overview" id="route-journey-overview" type="button" aria-label="Show complete route overview" title="Show complete route overview">Overview</button>
+          <button id="route-journey-next" type="button" aria-label="Posición siguiente de la ruta" title="Posición siguiente de la ruta">&#8594;</button>
+          <button class="route-journey-overview" id="route-journey-overview" type="button" aria-label="Mostrar la vista general completa de la ruta" title="Mostrar la vista general completa de la ruta">Resumen</button>
         </div>
-        <small class="route-probe-status" id="route-probe-status" aria-live="polite">Click a start, then an end. Paths follow the arrows.</small>
+        <small class="route-probe-status" id="route-probe-status" aria-live="polite">Haz clic en un inicio y luego en un destino. Las rutas siguen las flechas.</small>
       </div>
       <div class="semantic-lens no-print" id="semantic-lens" hidden role="dialog" aria-modal="false" aria-labelledby="semantic-lens-title">
         <div class="semantic-lens-head">
           <span>
-            <span class="semantic-lens-eyebrow">Semantic lens</span>
-            <strong class="semantic-lens-title" id="semantic-lens-title">Compare system roles</strong>
+            <span class="semantic-lens-eyebrow">Lente semántica</span>
+            <strong class="semantic-lens-title" id="semantic-lens-title">Comparar funciones del sistema</strong>
           </span>
-          <button class="semantic-lens-close" id="semantic-lens-close" type="button" aria-label="Close semantic lens">&#215;</button>
+          <button class="semantic-lens-close" id="semantic-lens-close" type="button" aria-label="Cerrar el lente semántico">&#215;</button>
         </div>
-        <p class="semantic-lens-instruction">Choose up to two semantic kinds. One reveals its real traffic; two compare only direct authored relationships.</p>
-        <div class="semantic-lens-kinds" id="semantic-lens-kinds" role="group" aria-label="Semantic kinds"></div>
-        <p class="semantic-lens-status" id="semantic-lens-status" aria-live="polite">Choose a kind to inspect its nodes and touching relationships.</p>
+        <p class="semantic-lens-instruction">Elige hasta dos tipos semánticos. Uno muestra su tráfico real; dos comparan solo relaciones directas definidas.</p>
+        <div class="semantic-lens-kinds" id="semantic-lens-kinds" role="group" aria-label="Tipos semánticos"></div>
+        <p class="semantic-lens-status" id="semantic-lens-status" aria-live="polite">Elige un tipo para inspeccionar sus nodos y relaciones.</p>
         <div class="semantic-lens-actions">
-          <button id="semantic-lens-copy" type="button" aria-label="Copy link to semantic lens" hidden>Copy link</button>
-          <button id="semantic-lens-clear" type="button" aria-label="Clear semantic lens">Clear</button>
+          <button id="semantic-lens-copy" type="button" aria-label="Copiar enlace al lente semántico" hidden>Copiar enlace</button>
+          <button id="semantic-lens-clear" type="button" aria-label="Borrar el lente semántico">Limpiar</button>
         </div>
       </div>
       <div class="overview-map no-print" id="overview-map" hidden role="region" aria-labelledby="overview-map-title">
         <div class="overview-map-head">
           <span class="overview-map-live" aria-hidden="true"></span>
           <span class="overview-map-copy">
-            <strong id="overview-map-title">Semantic radar</strong>
-            <small id="overview-map-status" aria-live="polite">Building overview</small>
+            <strong id="overview-map-title">Radar semántico</strong>
+            <small id="overview-map-status" aria-live="polite">Preparando la vista general</small>
           </span>
-          <button class="overview-map-expand" id="overview-map-expand" type="button" aria-label="Open full semantic radar">Open radar</button>
-          <button class="overview-map-close" id="overview-map-close" type="button" aria-label="Close semantic radar">&#215;</button>
+          <button class="overview-map-expand" id="overview-map-expand" type="button" aria-label="Abrir el radar semántico completo">Abrir radar</button>
+          <button class="overview-map-close" id="overview-map-close" type="button" aria-label="Cerrar el radar semántico">&#215;</button>
         </div>
-        <div class="overview-map-surface" id="overview-map-surface" tabindex="0" role="group" aria-label="Diagram overview. Click a node to focus it, or use arrow keys to pan."></div>
-        <div class="overview-map-hint" aria-hidden="true"><span>Click node</span><span>Drag to pan</span></div>
+        <div class="overview-map-surface" id="overview-map-surface" tabindex="0" role="group" aria-label="Vista general del diagrama. Haz clic en un nodo para enfocarlo, o usa las flechas para desplazarte."></div>
+        <div class="overview-map-hint" aria-hidden="true"><span>Haz clic en un nodo</span><span>Arrastra para desplazarte</span></div>
       </div>
-      <p class="overview-map-feedback no-print" id="overview-map-feedback" role="status" aria-live="polite" hidden>Semantic radar needs more MAP space.</p>
-      <button class="rail-reveal no-print" id="rail-reveal" type="button" hidden aria-controls="reader-rail" aria-expanded="false"><span class="rail-reveal-icon" aria-hidden="true"></span><span>Notes &amp; index</span></button>
-      <div class="diagram-nav no-print" role="toolbarra" aria-label="Diagram view controls">
-        <button id="btn-route-probe" type="button" aria-label="Trace a directed route" aria-pressed="false" aria-controls="route-probe" title="Trace route (R)">ROUTE</button>
-        <button id="btn-overview-map" type="button" aria-label="Open semantic radar" aria-expanded="false" aria-controls="overview-map" title="Semantic radar (M)">MAP</button>
-        <button id="btn-semantic-lens" type="button" aria-label="Open semantic lens" aria-haspopup="dialog" aria-expanded="false" aria-pressed="false" aria-controls="semantic-lens" title="Semantic lens (L)">LENS</button>
-        <button id="btn-node-finder" type="button" aria-label="Find a node" aria-haspopup="dialog" aria-expanded="false" aria-controls="node-finder" title="Find a node (/)" data-node-finder-trigger><span class="diagram-nav-icon find" aria-hidden="true"></span></button>
-        <button id="btn-diagram-guide" type="button" aria-label="Open diagram guide" aria-haspopup="dialog" aria-expanded="false" aria-controls="diagram-guide" title="Diagram guide (?)"><span class="diagram-nav-icon guide" aria-hidden="true"></span></button>
-        <button data-view="out" type="button" aria-label="Zoom out" title="Zoom out (-)"><span class="diagram-nav-icon minus" aria-hidden="true"></span></button>
-        <button data-view="reset" type="button" aria-label="Reset diagram view" title="Reset view (0)"><span class="diagram-nav-detail" data-view-detail hidden>READ</span><span class="diagram-nav-percent" data-view-percent>100%</span></button>
-        <button data-view="in" type="button" aria-label="Zoom in" title="Zoom in (+)"><span class="diagram-nav-icon plus" aria-hidden="true"></span></button>
+      <p class="overview-map-feedback no-print" id="overview-map-feedback" role="status" aria-live="polite" hidden>Semantic Radar necesita más espacio de MAPA.</p>
+      <button class="rail-reveal no-print" id="rail-reveal" type="button" hidden aria-controls="reader-rail" aria-expanded="false"><span class="rail-reveal-icon" aria-hidden="true"></span><span>Notas e índice</span></button>
+      <div class="diagram-nav no-print" role="toolbar" aria-label="Controles de vista del diagrama">
+        <button id="btn-route-probe" type="button" aria-label="Trazar una ruta dirigida" aria-pressed="false" aria-controls="route-probe" title="Trazar ruta (R)">RUTA</button>
+        <button id="btn-overview-map" type="button" aria-label="Abrir el radar semántico" aria-expanded="false" aria-controls="overview-map" title="Radar semántico (M)">MAPA</button>
+        <button id="btn-semantic-lens" type="button" aria-label="Abrir el lente semántico" aria-haspopup="dialog" aria-expanded="false" aria-pressed="false" aria-controls="semantic-lens" title="Lente semántico (L)">LENTE</button>
+        <button id="btn-node-finder" type="button" aria-label="Buscar un nodo" aria-haspopup="dialog" aria-expanded="false" aria-controls="node-finder" title="Buscar un nodo (/)" data-node-finder-trigger><span class="diagram-nav-icon find" aria-hidden="true"></span></button>
+        <button id="btn-diagram-guide" type="button" aria-label="Abrir la guía del diagrama" aria-haspopup="dialog" aria-expanded="false" aria-controls="diagram-guide" title="Guía del diagrama (?)"><span class="diagram-nav-icon guide" aria-hidden="true"></span></button>
+        <button data-view="out" type="button" aria-label="Alejar" title="Alejar (-)"><span class="diagram-nav-icon minus" aria-hidden="true"></span></button>
+        <button data-view="reset" type="button" aria-label="Restablecer la vista del diagrama" title="Restablecer vista (0)"><span class="diagram-nav-detail" data-view-detail hidden>LECTURA</span><span class="diagram-nav-percent" data-view-percent>100%</span></button>
+        <button data-view="in" type="button" aria-label="Acercar" title="Acercar (+)"><span class="diagram-nav-icon plus" aria-hidden="true"></span></button>
       </div>
     </div>
 
     <aside class="reader-rail" id="reader-rail">
-    <div class="rail-controls no-print" role="toolbarra" aria-label="Side panel">
-      <button class="rail-control" id="rail-placement" type="button" hidden aria-label="Move panel below the diagram" title="Move panel below the diagram" data-placement="right"><span class="rail-control-icon placement" aria-hidden="true"></span></button>
-      <button class="rail-control" id="rail-collapse" type="button" hidden aria-controls="reader-rail" aria-expanded="true" aria-label="Collapse side panel" title="Collapse side panel"><span class="rail-control-icon collapse" aria-hidden="true"></span></button>
+    <div class="rail-controls no-print" role="toolbar" aria-label="Panel lateral">
+      <button class="rail-control" id="rail-placement" type="button" hidden aria-label="Mover el panel debajo" title="Mover el panel debajo" data-placement="right"><span class="rail-control-icon placement" aria-hidden="true"></span></button>
+      <button class="rail-control" id="rail-collapse" type="button" hidden aria-controls="reader-rail" aria-expanded="true" aria-label="Contraer panel lateral" title="Contraer panel lateral"><span class="rail-control-icon collapse" aria-hidden="true"></span></button>
     </div>
     <!-- Info Cards -->
     <div class="cards">
@@ -6756,10 +6756,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <h3>Trading Agent</h3>
         </div>
         <ul>
-          <li>Python simulation and research engine</li>
-          <li>M1 fixture replay uses NoAI and simulated execution</li>
-          <li>Acquisition and normalized replay are separate capabilities</li>
-          <li>Publisher is opt-in and defaults disabled</li>
+          <li>Motor de investigación y simulación en Python</li>
+          <li>La reproducción M1 con fixture usa NoAI y ejecución simulada</li>
+          <li>La adquisición y la reproducción normalizada son capacidades independientes</li>
+          <li>El publicador es opcional y está desactivado por defecto</li>
         </ul>
       </div>
 
@@ -6769,28 +6769,28 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <h3>Investment Hub</h3>
         </div>
         <ul>
-          <li>Next.js/TypeScript application with Supabase repositories</li>
-          <li>MCP read and write scopes are separated</li>
-          <li>Briefing mapping validates structured input; the server does not call an LLM</li>
+          <li>Aplicación Next.js/TypeScript con repositorios Supabase</li>
+          <li>Los permisos de lectura y escritura MCP están separados</li>
+          <li>La transformación del briefing valida la entrada estructurada; el servidor no invoca un LLM</li>
         </ul>
       </div>
 
       <div class="card">
         <div class="card-header">
           <div class="card-dot amber"></div>
-          <h3>Integration boundary</h3>
+          <h3>Límite de integración</h3>
         </div>
         <ul>
-          <li>Dashed edge marks a code-level candidate only</li>
-          <li>Hub receiver code is uncommitted in the audited checkout</li>
-          <li>Schema copies differ; no production connection or receipt was verified</li>
-          <li>Claim evidence is in the private evidence matrix</li>
+          <li>La línea discontinua solo indica un candidato implementado en código</li>
+          <li>El código receptor de Hub no está confirmado en la copia auditada</li>
+          <li>Las copias de esquema difieren; no se verificó conexión ni recibo en producción</li>
+          <li>La evidencia de las afirmaciones está en la matriz privada</li>
         </ul>
       </div>
     </div>
     <nav class="node-outline no-print" id="node-outline" hidden aria-labelledby="node-outline-title">
       <div class="node-outline-head">
-        <strong id="node-outline-title">Node index</strong>
+        <strong id="node-outline-title">Índice de nodos</strong>
         <span class="node-outline-count" id="node-outline-count"></span>
       </div>
       <ol class="node-outline-list" id="node-outline-list"></ol>
