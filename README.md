@@ -1,14 +1,16 @@
 # Financial Research and Decision Intelligence
 
-Designed and developed by Lucas Guinnot Cumplido
+Designed and developed by **Lucas Guinnot Cumplido**
 
-GitHub: [https://github.com/Lucasssgnc](https://github.com/Lucasssgnc)
+GitHub: [https://github.com/Lucasssgnc](https://github.com/Lucasssgnc) · LinkedIn: [https://www.linkedin.com/in/lucas-guinnot-cumplido-0b4263329/](https://www.linkedin.com/in/lucas-guinnot-cumplido-0b4263329/)
 
-LinkedIn: [https://www.linkedin.com/in/lucas-guinnot-cumplido-0b4263329/](https://www.linkedin.com/in/lucas-guinnot-cumplido-0b4263329/)
+**Language:** [English](README.md) · [Español](README.es.md)
 
-**GitHub Pages:** [Open the live case study](https://lucasssgnc.github.io/financial-research-case-study/)
+## Open the case study
 
-**Interactive diagrams:**
+**[Open the live GitHub Pages case study](https://lucasssgnc.github.io/financial-research-case-study/)**
+
+**Interactive Archify diagrams**
 
 - [Ecosystem architecture](https://lucasssgnc.github.io/financial-research-case-study/diagrams/ecosystem.html)
 - [Financial data lifecycle](https://lucasssgnc.github.io/financial-research-case-study/diagrams/data-flow.html)
@@ -19,7 +21,7 @@ A recruiter-focused, local-first case study of two complementary systems: Tradin
 
 ## Open locally
 
-Open `index.html` in a modern browser. The page uses local CSS and JavaScript. Each Archify diagram also has a standalone HTML view and SVG/PNG preview in `diagrams/`. No private API connection is needed.
+Open `index.html` in a modern browser. The page uses local CSS and JavaScript. Each Archify diagram also has a standalone HTML view and SVG/PNG preview in `diagrams/`. No private API connection is needed. The language switch follows the selected language across the corresponding page routes and does not depend on browser storage.
 
 ## Technical boundaries
 
@@ -32,6 +34,7 @@ Open `index.html` in a modern browser. The page uses local CSS and JavaScript. E
 
 - `assets/` — page styling and responsive navigation behavior.
 - `diagrams/` — four interactive Archify HTML diagrams and SVG/PNG previews.
+- `es/` — complete Spanish page and translated interactive diagrams and SVG previews.
 - `ATTRIBUTIONS.md` — diagram/font/mark notice and reuse guidance.
 
 Internal evidence matrices, repository paths, audit reports, hashes and review notes are maintained in a separate private review package.
